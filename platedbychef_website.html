@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="PlatedByChef — professional restaurant and cafe consultancy, menu development, recipe development, kitchen setup and staff training.">
+<meta name="theme-color" content="#10100f">
+<title>PlatedByChef | Culinary Consulting & Kitchen Solutions</title>
+<style>
+:root{--bg:#10100f;--panel:#191917;--gold:#c9a45c;--gold2:#e8cf96;--cream:#f4efe5;--muted:#b9b2a5;--line:rgba(201,164,92,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1140px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(16,16,15,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:Georgia,serif;font-size:23px;letter-spacing:1px}.brand span{color:var(--gold)}.links{display:flex;gap:25px;align-items:center;font-size:13px;color:var(--muted)}.links a:hover{color:var(--gold2)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--cream);padding:8px 11px;border-radius:6px}
+.btn{display:inline-block;background:var(--gold);color:#17140e;padding:13px 20px;border-radius:3px;font-weight:700;font-size:13px;letter-spacing:.4px;border:1px solid var(--gold);transition:.2s}.btn:hover{background:var(--gold2);transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--gold2)}
+.hero{min-height:650px;display:grid;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(16,16,15,.98) 0%,rgba(16,16,15,.88) 48%,rgba(16,16,15,.3) 100%),url('https://images.unsplash.com/photo- chef-kitchen-placeholder?auto=format&fit=crop&w=1800&q=85');background-color:#171612;background-image:linear-gradient(90deg,rgba(16,16,15,.98) 0%,rgba(16,16,15,.88) 48%,rgba(16,16,15,.55) 100%),url('https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1800&q=85');background-size:cover;background-position:center}
+.hero-content{padding:90px 0;max-width:680px}.eyebrow{color:var(--gold2);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:bold}.hero h1{font-family:Georgia,serif;font-size:clamp(43px,7vw,76px);line-height:1.04;font-weight:400;margin:18px 0}.hero h1 em{color:var(--gold2);font-style:normal}.hero p{color:#d0c9bd;max-width:550px;font-size:17px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:88px 0}.section-head{max-width:680px;margin-bottom:38px}.section-head h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(32px,4vw,47px);line-height:1.15;margin:10px 0 14px}.section-head p{color:var(--muted);margin:0}.gold{color:var(--gold2)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.photo{min-height:420px;border:1px solid var(--line);background:linear-gradient(0deg,rgba(0,0,0,.12),rgba(0,0,0,.12)),url('https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1000&q=85') center/cover;border-radius:4px}.about-copy p{color:var(--muted)}.signature{font-family:Georgia,serif;color:var(--gold2);font-size:23px;margin-top:24px}
+.services{background:#151513}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:26px;background:var(--panel);border:1px solid var(--line);min-height:210px}.num{color:var(--gold);font-family:Georgia,serif;font-size:24px}.card h3{font-family:Georgia,serif;font-size:22px;font-weight:400;margin:12px 0 8px}.card p{color:var(--muted);font-size:14px;margin:0}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.step{border-top:1px solid var(--gold);padding-top:18px}.step h3{font-family:Georgia,serif;font-weight:400;font-size:20px}.step p{font-size:14px;color:var(--muted)}
+.training{background:linear-gradient(120deg,#211d14,#151513);border:1px solid var(--line);padding:38px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}.training h2{font:400 36px/1.15 Georgia,serif;margin:8px 0 12px}.training p{color:var(--muted)}.training ul{color:var(--muted);padding-left:19px}.training li{margin:8px 0}
+.contact{background:#151513}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px}.contact-box{background:var(--panel);border:1px solid var(--line);padding:28px}.contact-box p{color:var(--muted)}.contact-line{padding:13px 0;border-bottom:1px solid var(--line)}.contact-line strong{display:block;color:var(--gold2);font-size:12px;letter-spacing:1px;text-transform:uppercase}.contact-line span{color:var(--cream)}.notice{font-size:12px;color:#d9bd7d!important;margin-top:18px}
+footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#151513;padding:20px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.about-grid,.contact-grid,.training{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.process-grid{grid-template-columns:repeat(2,1fr)}.hero{min-height:590px}}
+@media(max-width:520px){section{padding:65px 0}.cards{grid-template-columns:1fr}.hero-content{padding:75px 0}.photo{min-height:300px}.training{padding:25px}.process-grid{gap:10px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home">Plated<span>ByChef</span></a>
+<button class="menu" aria-label="Toggle menu" onclick="document.querySelector('.links').classList.toggle('open')">Menu</button>
+<nav class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#approach">Our Process</a><a href="#contact">Contact</a><a class="btn" href="#contact">Work With Us</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-content">
+<div class="eyebrow">Culinary Consulting · Kitchen Solutions</div>
+<h1>Great food starts<br>with a <em>great kitchen.</em></h1>
+<p>Professional culinary solutions for restaurants, cafés and food businesses — from concept and menu development to kitchen setup and team training.</p>
+<div class="actions"><a class="btn" href="#contact">Discuss Your Project</a><a class="btn outline" href="#services">Explore Services</a></div>
+</div></div></section>
+<section id="about"><div class="wrap about-grid"><div class="photo" role="img" aria-label="Chef working in a professional kitchen"></div><div class="about-copy">
+<div class="eyebrow">About PlatedByChef</div><div class="section-head"><h2>Built on craft.<br><span class="gold">Focused on results.</span></h2></div>
+<p>PlatedByChef helps food businesses build stronger kitchen operations and memorable menus. We bring practical kitchen experience, thoughtful food development and a hands-on approach to every project.</p>
+<p>Whether you are opening a new café, refreshing your menu or developing your kitchen team, we work with you to create a clear, workable plan.</p>
+<div class="signature">Vijay <span style="font:12px Arial;color:#b9b2a5">| Founder · Chef</span></div>
+</div></div></section>
+<section class="services" id="services"><div class="wrap">
+<div class="section-head"><div class="eyebrow">What We Do</div><h2>Complete solutions for <span class="gold">food businesses.</span></h2><p>Practical, end-to-end support to help your restaurant or café run with confidence.</p></div>
+<div class="cards">
+<article class="card"><div class="num">01</div><h3>Restaurant & Café Consultancy</h3><p>Concept guidance, kitchen workflow planning and practical operational support for food businesses.</p></article>
+<article class="card"><div class="num">02</div><h3>Menu Planning & Development</h3><p>Thoughtful menus shaped around your concept, customers, kitchen capacity and business goals.</p></article>
+<article class="card"><div class="num">03</div><h3>Recipe Development</h3><p>Recipe creation, standardisation and clear preparation methods for consistent results.</p></article>
+<article class="card"><div class="num">04</div><h3>Kitchen Setup</h3><p>Guidance on kitchen layout, equipment needs, station planning and smooth workflow.</p></article>
+<article class="card"><div class="num">05</div><h3>Staff Training</h3><p>Hands-on guidance for kitchen teams, preparation standards, consistency and service readiness.</p></article>
+<article class="card"><div class="num">06</div><h3>Food & Kitchen Operations</h3><p>Support with kitchen systems, hygiene practices, prep planning and day-to-day organisation.</p></article>
+</div></div></section>
+<section id="approach"><div class="wrap">
+<div class="section-head"><div class="eyebrow">How We Work</div><h2>A clear path from <span class="gold">idea to execution.</span></h2><p>Every project starts with understanding your business and ends with practical steps your team can use.</p></div>
+<div class="process-grid">
+<div class="step"><div class="eyebrow">Step 01</div><h3>Understand</h3><p>We learn about your concept, goals, customers and kitchen requirements.</p></div>
+<div class="step"><div class="eyebrow">Step 02</div><h3>Plan</h3><p>We develop a project plan covering the services and deliverables you need.</p></div>
+<div class="step"><div class="eyebrow">Step 03</div><h3>Implement</h3><p>We work through menu, recipes, kitchen systems and agreed setup tasks.</p></div>
+<div class="step"><div class="eyebrow">Step 04</div><h3>Train & Refine</h3><p>We guide the team and help refine processes for consistent execution.</p></div>
+</div></div></section>
+<section><div class="wrap"><div class="training">
+<div><div class="eyebrow">Team Development</div><h2>Practical staff training.<br><span class="gold">Stronger kitchen teams.</span></h2><p>Training can be planned for up to two months, based on your project scope, team size and operational needs.</p></div>
+<div><ul><li>Preparation and mise en place standards</li><li>Recipe execution and consistency</li><li>Kitchen hygiene and safe work practices</li><li>Station organisation and teamwork</li><li>Service workflow and kitchen discipline</li></ul><a class="btn" href="#contact">Enquire About Training</a></div>
+</div></div></section>
+<section class="contact" id="contact"><div class="wrap contact-grid">
+<div><div class="eyebrow">Let's Build Something Great</div><div class="section-head"><h2>Have a project in mind?</h2><p>Tell us about your restaurant, café or food business. Let's discuss how PlatedByChef can help.</p></div><a class="btn" href="mailto:hello@platedbychef.com?subject=PlatedByChef%20Business%20Enquiry">Send an Email</a></div>
+<div class="contact-box"><h3 style="font:400 25px Georgia,serif;margin-top:0">Business Enquiries</h3>
+<div class="contact-line"><strong>Brand</strong><span>PlatedByChef</span></div>
+<div class="contact-line"><strong>Founder</strong><span>Vijay · Chef</span></div>
+<div class="contact-line"><strong>WhatsApp</strong><span>Number to be added</span></div>
+<div class="contact-line"><strong>Email</strong><span>Business email to be confirmed</span></div>
+<p class="notice">Contact details shown here are placeholders until you provide your official business number and email.</p>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> PlatedByChef. All rights reserved.</span><span>Crafted for food businesses · By Vijay</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
